@@ -4,10 +4,10 @@ import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 const features = [
-  "Porcelanatos y cerámicos de alto tránsito",
-  "Amplia variedad: mármoles, cementicios, maderas, piedra",
-  "Tecnología de última generación, baja absorción",
-  "Líneas premium con formatos grandes y piezas rectificadas",
+  "Alto tránsito: residencial, comercial e industrial",
+  "Mármoles, cementicios, maderas y piedra",
+  "Baja absorción, máxima resistencia al desgaste",
+  "Formatos grandes y piezas rectificadas",
   "Venta mayorista para constructoras y arquitectos",
 ];
 
@@ -18,9 +18,9 @@ export default function Revestimientos() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Image */}
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0 }}
             transition={{ duration: 0.6 }}
             className="relative"
           >
@@ -43,9 +43,9 @@ export default function Revestimientos() {
 
           {/* Content */}
           <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0 }}
             transition={{ duration: 0.6 }}
           >
             <span className="text-[#E85020] text-xs font-bold uppercase tracking-widest">
@@ -57,11 +57,10 @@ export default function Revestimientos() {
               para cada proyecto.
             </h2>
             <p className="mt-5 text-zinc-400 text-lg leading-relaxed">
-              Somos distribuidores mayoristas de{" "}
-              <strong className="text-white">Eliane</strong>, líder en
-              revestimientos cerámicos de Latinoamérica. Materiales de alta
-              performance para obras que exigen diseño, resistencia y
-              durabilidad.
+              Distribuidores mayoristas de{" "}
+              <strong className="text-white">Eliane</strong> — líder en
+              porcelanatos de Latinoamérica. Alta performance, diseño y
+              durabilidad para cualquier proyecto.
             </p>
 
             <ul className="mt-7 space-y-3">

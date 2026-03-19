@@ -69,7 +69,7 @@ export default function Projects() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0 }}
           transition={{ duration: 0.5 }}
           className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14"
         >
@@ -84,8 +84,7 @@ export default function Projects() {
             </h2>
           </div>
           <p className="text-zinc-400 text-base max-w-sm">
-            Más de 45 años acompañando a desarrollistas, constructores y
-            familias a concretar sus proyectos.
+            45 años acompañando a desarrollistas y constructores.
           </p>
         </motion.div>
 
@@ -96,7 +95,7 @@ export default function Projects() {
               key={i}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0 }}
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="group relative rounded-2xl overflow-hidden cursor-pointer"
             >
@@ -145,7 +144,7 @@ export default function Projects() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0 }}
           transition={{ duration: 0.5 }}
           className="mt-12 text-center"
         >

@@ -30,7 +30,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es" className={inter.variable}>
-      <body className="bg-zinc-950 text-white antialiased">{children}</body>
+      <body className="bg-zinc-950 text-white antialiased overflow-x-hidden">
+        <div className="w-full overflow-x-hidden">{children}</div>
+      </body>
     </html>
   );
 }

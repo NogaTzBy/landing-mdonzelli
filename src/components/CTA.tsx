@@ -16,7 +16,7 @@ export default function CTA() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0 }}
           transition={{ duration: 0.6 }}
         >
           <span className="text-[#E85020] text-xs font-bold uppercase tracking-widest">
@@ -27,8 +27,7 @@ export default function CTA() {
             <span className="text-[#E85020]">en mente?</span>
           </h2>
           <p className="mt-6 text-zinc-400 text-lg max-w-xl mx-auto leading-relaxed">
-            Nuestros especialistas están listos para ayudarte. Recibí
-            asesoramiento personalizado y presupuesto sin compromiso.
+            Presupuesto sin compromiso. Respuesta inmediata.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">

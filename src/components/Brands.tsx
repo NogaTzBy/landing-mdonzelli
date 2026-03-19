@@ -17,7 +17,7 @@ export default function Brands() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0 }}
           transition={{ duration: 0.5 }}
           className="text-center mb-12"
         >
@@ -36,7 +36,7 @@ export default function Brands() {
               key={i}
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0 }}
               transition={{ duration: 0.4, delay: i * 0.08 }}
               className="bg-zinc-950 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center text-center hover:border-[#E85020]/30 transition-colors duration-300 group"
             >

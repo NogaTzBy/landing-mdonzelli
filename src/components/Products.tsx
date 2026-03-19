@@ -8,7 +8,7 @@ const categories = [
     icon: Tractor,
     tag: "Rural",
     title: "Campo",
-    desc: "Materiales especializados para proyectos rurales, cercos, galpones e infraestructura agropecuaria.",
+    desc: "Para cercos, galpones e infraestructura agropecuaria.",
     products: [
       "Alambres galvanizados",
       "Postes metálicos",
@@ -22,7 +22,7 @@ const categories = [
     icon: Building2,
     tag: "Construcción",
     title: "Construcción",
-    desc: "Hierros, aceros y materiales de construcción para obras de gran envergadura y proyectos comerciales.",
+    desc: "Hierros, aceros y perfiles para obras de gran envergadura.",
     products: [
       "Hierros ADN",
       "Perfiles C · UPN · LPN",
@@ -36,7 +36,7 @@ const categories = [
     icon: Home,
     tag: "Hogar",
     title: "Tu Propio Hogar",
-    desc: "Todo lo que necesitás para mejorar, ampliar o construir tu hogar con la mejor calidad.",
+    desc: "Para mejorar, ampliar o construir tu hogar.",
     products: [
       "Ángulos y planchuelas",
       "Perfiles Tee",
@@ -56,7 +56,7 @@ export default function Products() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0 }}
           transition={{ duration: 0.5 }}
           className="text-center mb-16"
         >
@@ -69,8 +69,7 @@ export default function Products() {
             <span className="text-zinc-400">para construir mejor.</span>
           </h2>
           <p className="mt-4 text-zinc-400 text-lg max-w-xl mx-auto">
-            Stock permanente en materiales de construcción, rurales y para el
-            hogar. Asesoramiento técnico incluido.
+            Stock permanente. Asesoramiento técnico incluido.
           </p>
         </motion.div>
 
@@ -81,7 +80,7 @@ export default function Products() {
               key={i}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={{ once: true, amount: 0 }}
               transition={{ duration: 0.5, delay: i * 0.12 }}
               className="group bg-zinc-950 border border-zinc-800 rounded-2xl overflow-hidden hover:border-[#E85020]/40 transition-all duration-300"
             >

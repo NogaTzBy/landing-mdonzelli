@@ -7,22 +7,22 @@ const pillars = [
   {
     icon: ShieldCheck,
     title: "Asesoramiento técnico",
-    desc: "Especialistas con más de 40 años de experiencia te ayudan a elegir los mejores materiales para tu proyecto.",
+    desc: "Especialistas con 40+ años de experiencia listos para ayudarte.",
   },
   {
     icon: Zap,
     title: "Stock inmediato",
-    desc: "Miles de productos disponibles. No esperás, llevás todo lo que necesitás hoy mismo.",
+    desc: "Miles de productos disponibles. Llevás todo el mismo día.",
   },
   {
     icon: Wrench,
     title: "Entregas programadas",
-    desc: "Logística propia para entregas en Río Cuarto y toda la región. Coordinamos según tu cronograma de obra.",
+    desc: "Logística propia en Río Cuarto y toda la región.",
   },
   {
     icon: MapPin,
     title: "Marcas líderes",
-    desc: "Representantes oficiales de Acindar, Ternium, Weber, Saint-Gobain y las mejores marcas del mercado.",
+    desc: "Representantes oficiales de Acindar, Ternium y Saint-Gobain.",
   },
 ];
 
@@ -33,9 +33,9 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left text */}
           <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0 }}
             transition={{ duration: 0.6 }}
           >
             <span className="text-[#E85020] text-xs font-bold uppercase tracking-widest">
@@ -46,18 +46,11 @@ export default function About() {
               <span className="text-zinc-400">construyendo confianza.</span>
             </h2>
             <p className="mt-6 text-zinc-400 text-lg leading-relaxed">
-              M. Donzelli y Cía nació en Río Cuarto con una premisa simple:
-              proveer materiales de primera calidad con el mejor servicio. Hoy,
-              más de <strong className="text-white">45 años después</strong>,
-              seguimos siendo el socio de confianza de constructores, arquitectos
-              y desarrollistas de toda la región.
-            </p>
-            <p className="mt-4 text-zinc-400 text-lg leading-relaxed">
-              Somos proveedores oficiales de{" "}
-              <span className="text-white font-semibold">Acindar</span> y{" "}
-              <span className="text-white font-semibold">Saint-Gobain</span>,
-              con stock permanente y logística propia para que tu obra no se
-              detenga.
+              Más de <strong className="text-white">45 años</strong> proveyendo
+              materiales de primera calidad en Río Cuarto. Proveedores oficiales
+              de <span className="text-white font-semibold">Acindar</span>,{" "}
+              <span className="text-white font-semibold">Ternium</span> y{" "}
+              <span className="text-white font-semibold">Saint-Gobain</span>.
             </p>
             <div className="mt-8 flex items-center gap-4">
               <a
@@ -78,7 +71,7 @@ export default function About() {
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0 }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
                 className="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 hover:border-[#E85020]/30 transition-colors duration-300 group"
               >

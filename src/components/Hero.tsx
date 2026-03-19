@@ -74,10 +74,9 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="mt-6 text-lg sm:text-xl text-zinc-300 leading-relaxed max-w-2xl"
         >
-          Hierros, aceros y revestimientos de primera calidad. Más de{" "}
+          Hierros, aceros y materiales de construcción de primera calidad.{" "}
           <strong className="text-white">45 años</strong> siendo el socio
-          confiable de constructores, arquitectos y desarrollistas en Río Cuarto
-          y toda la región.
+          de constructores y desarrollistas en Río Cuarto.
         </motion.p>
 
         {/* CTAs */}
